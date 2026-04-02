@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+  <!-- Product placeholders -->
+  <h1 id="product-name"></h1>
+  <p id="product-price"></p>
+  <div id="product-details"></div>
+  <!-- <img src="assets/Layout/alibaba/Image/cloth/Bitmap.png"> -->
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo">
+      <img src="assets/Layout/Brand/logo-colored.png" alt="logo">
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search">
+      <select>
+        <option>All category</option>
+      </select>
+      <button>Search</button>
+    </div>
+
+
+    <div class="icons">
+
+      <div class="icon-box">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/profile icon/Layout/Vector.png" class="nav-icon">
+        <span>Profile</span>
+      </div>
+
+      <div class="icon-box">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/message icon/Layout/Vector.png" class="nav-icon">
+        <span>Message</span>
+      </div>
+
+      <div class="icon-box">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/heart icon/Layout/Vector.png" class="nav-icon">
+        <span>Orders</span>
+      </div>
+
+      <div class="icon-box" id="cart-nav-btn">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/cart icon/Layout/Vector.png" class="nav-icon">
+        <span>My cart <span id="cart-count" class="cart-badge">0</span></span>
+      </div>
+
+    </div>
+
+
+  </header>
+
+
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <ul>
+      <li>☰ All category</li>
+      <li>Hot offers</li>
+      <li>Gift boxes</li>
+      <li>Projects</li>
+      <li>Menu item</li>
+      <li>Help</li>
+    </ul>
+
+
+    <div class="nav-right">
+      <span>English, USD </span>
+
+      <span>
+        Ship to
+        <img src="assets/assets/Layout1/Image/flags/DE@2x.png" alt="flag">
+      </span>
+    </div>
+
+  </nav>
+
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    Home > Clothings > Men’s wear > Summer clothing
+  </div>
+
+
+  <!-- PRODUCT DETAIL SECTION -->
+  <div class="product-page">
+
+    <!-- LEFT IMAGE -->
+    <div class="product-left">
+      <img src="assets/Layout/alibaba/Image/cloth/Bitmap.png">
+
+
+
+      <div class="thumbs">
+        <img src="assets/Layout/alibaba/Image/cloth/Bitmap.png">
+
+      </div>
+    </div>
+
+    <!-- CENTER DETAILS -->
+    <div class="product-center">
+      <p class="stock">✔ In stock</p>
+
+      <h3>T-shirts with multiple colors, for men</h3>
+
+      <div class="rating">
+        ⭐⭐⭐⭐⭐ <span>9.3</span> | 32 reviews | 154 orders
+      </div>
+
+      <div class="price-box">
+        <div>$98.00<br><span>50-100 pcs</span></div>
+        <div>$90.00<br><span>100-700 pcs</span></div>
+        <div>$78.00<br><span>700+ pcs</span></div>
+      </div>
+
+      <p><b>Price:</b> <span id="product-price">fixed</span></p>
+      <p><b>Type:</b> Classic shoes</p>
+      <p><b>Material:</b> Plastic material</p>
+      <p><b>Design:</b> Modern nice</p>
+    </div>
+
+
+
+
+    <!-- RIGHT BOX -->
+    <div class="product-right">
+      <h4>Supplier Guanjoi Trading LLC</h4>
+
+      <p>Germany, Berlin</p>
+      <p>Verified Seller</p>
+      <p>Worldwide Shipping</p>
+
+      <button class="inquiry-btn">Send inquiry</button>
+      <button class="profile-btn">Seller profile</button>
+
+
+
+      <!-- SAVE FOR LATER -->
+      <div class="save-later">
+        <span>♡</span>
+        <p>Save for later</p>
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- TABS SECTION -->
+  <div class="tabs-container">
+
+    <!-- TAB BUTTONS -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="desc">Description</button>
+      <button class="tab-btn" data-tab="reviews">Reviews</button>
+      <button class="tab-btn" data-tab="shipping">Shipping</button>
+      <button class="tab-btn" data-tab="about">About Company</button>
+    </div>
+
+    <!-- TAB CONTENT -->
+
+    <!-- DESCRIPTION -->
+    <div class="tab-content active" id="desc">
+      <p>High quality cotton shirt perfect for daily wear.</p>
+    </div>
+
+    <!-- REVIEWS -->
+    <div class="tab-content" id="reviews">
+      <h3>Customer Reviews</h3>
+      <p>⭐⭐⭐⭐☆ (4.0)</p>
+
+      <h4>Related Product</h4>
+      <img src="assets/assets/Layout/alibaba/Image/cloth/Bitmap (2).png" width="120" alt="Related Products">
+    </div>
+
+    <!-- SHIPPING -->
+    <div class="tab-content" id="shipping">
+      <p>Shipping takes 5-7 business days. Free delivery available on orders above $50.</p>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="tab-content" id="about">
+      <p>
+        Our mission is to deliver best products at affordable prices.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="tab-content active" id="desc">
+    <div class="desc-wrapper">
+      <!-- Left: Table -->
+      <div class="desc-table">
+        <table>
+          <tr>
+            <td><strong>Model</strong></td>
+            <td>Hoodie X200</td>
+          </tr>
+          <tr>
+            <td><strong>Style</strong></td>
+            <td>Modern Casual</td>
+          </tr>
+          <tr>
+            <td><strong>Certificate</strong></td>
+            <td>ISO 9001</td>
+          </tr>
+          <tr>
+            <td><strong>Size</strong></td>
+            <td>M / L / XL</td>
+          </tr>
+          <tr>
+            <td><strong>Memory</strong></td>
+            <td>N/A</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Right: Tick Features -->
+      <div class="desc-features">
+        <ul>
+          <li><span class="tick">&#10003;</span> Water-resistant fabric</li>
+          <li><span class="tick">&#10003;</span> Soft inner lining</li>
+          <li><span class="tick">&#10003;</span> Adjustable hood</li>
+          <li><span class="tick">&#10003;</span> Multiple pockets</li>
+          <li><span class="tick">&#10003;</span> Durable stitching</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider + Buttons -->
+    <div class="divider"></div>
+    <div class="desc-buttons">
+      <button id="buy-now" class="btn buy-btn">
+        <img src="assets/assets/Layout/Misc/market-button.png" alt="" class="btn-icon">
+        Buy Now
+      </button>
+      <button id="add-to-cart" class="btn cart-btn">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/cart icon/Layout/Vector.png" alt=""
+          class="btn-icon">
+        Add to cart
+      </button>
+      <button id="save-for-later" class="btn save-btn">
+        <img src="assets/assets/Layout/Form/input-group/Icon/control/heart icon/Layout/Vector.png" alt=""
+          class="btn-icon">
+        Save for later
+      </button>
+    </div>
+  </div>
+
+
+  <!-- NEWSLETTER SECTION -->
+  <div class="newsletter">
+    <h2>Subscribe on our newsletter</h2>
+    <p>Get daily news on upcoming offers from many suppliers all over the world</p>
+
+    <div class="subscribe-box">
+      <input type="email" placeholder="Email">
+      <button>Subscribe</button>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <!-- LEFT BRAND -->
+      <div class="footer-brand">
+
+        <div class="logo">
+          <img src="assets/Layout/Brand/logo-colored.png" alt="logo">
+        </div>
+
+        <p>
+          Best information about the company goes here but now lorem ipsum is
+        </p>
+
+        <!-- 🔥 ICONS ROW -->
+        <div class="footer-icons">
+          <img src="assets/Layout/Icon-contact/social/facebook3.png" alt="">
+          <img src="assets/Layout/Icon-contact/social/twitter3.png" alt="">
+          <img src="assets/Layout/Icon-contact/social/linkedin3.png" alt="">
+          <img src="assets/Layout/Icon-contact/social/instagram3.png" alt="">
+          <img src="assets/Layout/Icon-contact/social/youtube3.png" alt="">
+        </div>
+
+
+
+      </div> <!-- ✅ IMPORTANT CLOSE -->
+
+      <!-- LINKS -->
+      <div class="footer-links">
+        <h4>About</h4>
+        <a href="#">About Us</a>
+        <a href="#">Find store</a>
+        <a href="#">Categories</a>
+        <a href="#">Blogs</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Partnership</h4>
+        <a href="#">About Us</a>
+        <a href="#">Find store</a>
+        <a href="#">Categories</a>
+        <a href="#">Blogs</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Information</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Money Refund</a>
+        <a href="#">Shipping</a>
+        <a href="#">Contact us</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>For users</h4>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+        <a href="#">Settings</a>
+        <a href="#">My Orders</a>
+      </div>
+
+      <!-- APP -->
+      <div class="footer-app">
+        <h4>Get app</h4>
+        <img src="assets/Layout/Misc/Group.png">
+        <img src="assets/Layout/Misc/market-button.png">
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      <p>© 2023 Ecommerce.</p>
+      <p>
+        <img src="assets/assets/Layout1/Image/flags/US@2x.png" alt="icon" class="footer-icon"> English ⌃
+      </p>
+    </div>
+
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- JS -->
+  <script src="product detail.js"></script>
+</body>
+
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tabButtons = document.querySelectorAll('.tab-btn');
+    const tabContents = document.querySelectorAll('.tab-content');
+
+    tabButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Remove active class from all buttons
+        tabButtons.forEach(btn => btn.classList.remove('active'));
+
+        // Remove active class from all tab contents
+        tabContents.forEach(content => content.classList.remove('active'));
+
+        // Add active class to clicked button
+        button.classList.add('active');
+
+        // Show corresponding tab content
+        const tabId = button.getAttribute('data-tab');
+        document.getElementById(tabId).classList.add('active');
+      });
+    });
+  });
+</script>
+
+</html>
